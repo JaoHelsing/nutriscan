@@ -4,7 +4,7 @@ Repositório **público** de distribuição do NutriScan. Serve só para:
 
 1. **`version.json`** — manifesto que o app lê para saber se há atualização. O app
    busca este arquivo em
-   `https://raw.githubusercontent.com/jpcalabrezmoura/nutriscan/main/version.json`.
+   `https://raw.githubusercontent.com/JaoHelsing/nutriscan/main/version.json`.
 2. **Releases** — cada versão publica o instalador `NutriScan-Setup-x.y.z.exe` como
    asset de uma Release com tag `vx.y.z`.
 
@@ -20,7 +20,7 @@ Repositório **público** de distribuição do NutriScan. Serve só para:
 {
   "versao": "x.y.z",
   "minima": "x.y.z",
-  "url": "https://github.com/jpcalabrezmoura/nutriscan/releases/download/vx.y.z/NutriScan-Setup-x.y.z.exe",
+  "url": "https://github.com/JaoHelsing/nutriscan/releases/download/vx.y.z/NutriScan-Setup-x.y.z.exe",
   "notas": "O que mudou."
 }
 ```
